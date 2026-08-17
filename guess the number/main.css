@@ -1,0 +1,102 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background: #f7f9fb;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+  text-align: center;
+  margin-top: 20px;
+  color: black;
+}
+
+.Table-left-side{
+   display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 1000px;
+  gap: 40px;
+}
+
+.game-section,.Table-right-side{
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.game-section{
+    flex: 1;
+}
+
+.Table-left-side{
+    flex: 1;
+}
+
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 5px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+#grid div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  background-color: #3498db;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#grid div:hover {
+  background-color: #2980d9;
+}
+
+#grid div.clicked {
+  background: red;
+  cursor: default;
+}
+
+#guessnumberInput {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 8px;
+}
+
+th {
+  background: #2c3e50;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #eee;
+  margin-top: 30px;
+}
+
+footer strong {
+  color: #2c3e50;
+}

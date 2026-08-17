@@ -1,0 +1,40 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="main.css"> 
+    <title>Document</title> 
+</head> 
+<body> 
+    <div class="Table-left-side"> 
+        <section class="game-section"> 
+            <h2>Game Board</h2> 
+            <div id="grid"></div> 
+ 
+            <input type="number" id="guessnumberinput" placeholder="Enter a number between 1 and 100:"> 
+        </section> 
+ 
+        <section class="Table-right-side"> 
+            <h2>Results</h2> 
+ 
+            <table id="TableResult"> 
+                <thead> 
+                    <tr> 
+                        <th>Attempt</th> 
+                        <th>Instruction</th> 
+                        <th>Attempts Remaining</th> 
+                    </tr> 
+                </thead> 
+                <tbody></tbody> 
+            </table> 
+        </section> 
+ 
+        <footer> 
+            <p>Success Rate: <strong id="successRate"></strong></p>
+        </footer> 
+    </div> 
+     
+    <script src="main.js"></script> 
+</body> 
+</html>
